@@ -1,0 +1,196 @@
+/* --------------------------------
+   1. Global settings
+-------------------------------- */
+
+:root {
+    --background: #FFFFFF;
+    --text: #302e2a;
+    --muted: #77736c;
+    --link: #0000ff;
+    --border: #8080ff;
+
+    --font-body: "Times New Roman", serif;
+    --font-ui: Arial, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family: var(--font-body);
+    font-size: 17px;
+    line-height: 1.3;
+}
+
+
+/* --------------------------------
+   2. Main container
+-------------------------------- */
+
+.container {
+    width: min(100% - 40px, 720px);
+    margin: 90px auto;
+}
+
+
+/* --------------------------------
+   3. Header
+-------------------------------- */
+
+.site-header {
+    margin-bottom: 65px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border);
+}
+
+.site-title {
+    color: var(--text);
+    font-size: 24px;
+    font-weight: normal;
+    text-decoration: none;
+}
+
+.site-description {
+    margin-top: 5px;
+    color: var(--muted);
+    font-family: var(--font-ui);
+    font-size: 13px;
+}
+
+
+/* --------------------------------
+   4. Headings
+-------------------------------- */
+
+h1, h2, h3 {
+    color: var(--text);
+    font-weight: normal;
+    line-height: 1.3;
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 25px;
+    margin-top: 45px;
+}
+
+h3 {
+    font-size: 20px;
+}
+
+
+/* --------------------------------
+   5. Links
+-------------------------------- */
+
+a {
+    color: var(--link);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+}
+
+a:hover {
+    color: var(--text);
+}
+
+
+/* --------------------------------
+   6. Lists
+-------------------------------- */
+
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+
+/* --------------------------------
+   7. Blog listings
+-------------------------------- */
+
+.post-list {
+    list-style: none;
+    padding: 0;
+}
+
+.post-list li {
+    margin-bottom: 30px;
+}
+
+.post-date {
+    display: inline;
+    color: var(--muted);
+    font-family: var(--font-ui);
+    font-size: 12px;
+}
+
+.post-title {
+    font-size: 20px;
+}
+
+
+/* --------------------------------
+   8. Footer
+-------------------------------- */
+
+.site-footer {
+    margin-top: 90px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+
+    color: var(--muted);
+    font-family: var(--font-ui);
+    font-size: 12px;
+}
+
+.site-footer a {
+    font-family: var(--font-body);
+}
+
+
+/* --------------------------------
+   9. Mobile adjustments
+-------------------------------- */
+
+@media (max-width: 600px) {
+
+    .container {
+        margin: 45px auto;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    body {
+        font-size: 16px;
+    }
+
+}
+
+/* --------------------------------
+   10. Figures?
+-------------------------------- */
+figure {
+    margin: 2rem 0;
+}
+
+figcaption {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin-top: 0.6rem;
+    font-style: italic;
+}

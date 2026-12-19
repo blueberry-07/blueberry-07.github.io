@@ -1,0 +1,13 @@
+title: "Your Name"
+description: "Personal website, writing and research notes"
+url: "https://blueberry-07@github.io"
+baseurl: ""
+markdown: kramdown
+permalink: /writing/:year/:month/:day/:title/
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: post
