@@ -1,0 +1,7 @@
+First edit the project.
+Then check website locally using 'bundle exec jekyll serve --livereload'. 
+Then,
+git add .
+git commit -m "Update website"
+git push
+Done!
