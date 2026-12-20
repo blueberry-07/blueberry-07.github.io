@@ -10,7 +10,13 @@ I am a physics integrated masters student at the University of Cambridge.  My in
 
 ## Education
 
-As mentioned, I am currently at Cambridge.  I am in my fourth and final year.  Before university, I was in Hong Kong for secondary education with HKDSE, where I took physics, chemistry and biology as my electives (and I was the final cohort to take liberal studies before it was replaced).  Back then I spent a lot of time doing physics olympiads, and participated in IPhO twice, [see here](https://ipho-unofficial.org/countries/HKG/individual). 
+As mentioned, I am currently at Cambridge.  I am in my fourth and final year.  As part of the Natural Sciences Tripos, you get a bit of a choice on subjects each year, so here are what I am doing each year:
+- **Part III (4th year):** Physics (Advanced Quantum Condensed Matter Physics, Theories of Quantum Matter, Quantum Field Theory, Atomistic Simulation of Condensed Matter)
+- **Part II (3rd year):** Physics (Statistical Mechanics, Relativity, Advanced Quantum Physics, Optics and Electrodynamics, Astrophysical Fluid Dynamics, Particle and Nuclear Physics, Quantum Condensed Matter Physics, Soft Condensed Matter)
+- **Part IB (2nd year):** Physics A, Earth Sciences B, NST Mathematics
+- **Part IA (1st year):** Physics, Earth Sciences, Materials Science, NST Mathematics B
+
+Before university, I was in Hong Kong for secondary education with HKDSE, where I took physics, chemistry and biology as my electives (and I was the final cohort to take liberal studies before it was replaced).  Back then I spent a lot of time doing physics olympiads, and participated in IPhO twice, [see here](https://ipho-unofficial.org/countries/HKG/individual). 
 
 ## Research experience and interests
 

@@ -5,7 +5,7 @@ date: 2026-12-19
 permalink: /post-01/
 ---
 
-# **Life in winter**
+# Life in winter
 
 As a quick test for my first post, here are two short updates:
 
@@ -37,6 +37,6 @@ In the end, it spirals to, well, I want to earn more money!... But then, once yo
   <img
     src="{{ '/assets/images/post01/outdoors_walk_scenery.jpeg' | relative_url }}"
     alt="Outdoors picture"
-    style="max-width: 60%;"
+    style="max-width: 100%; width: 400px"
   >
 </figure>

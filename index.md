@@ -12,7 +12,7 @@ permalink: /
   >
 </figure>
 
-I am an integrated masters physics student at Corpus Christi College in the University of Cambridge.  This will be my homepage, with no particular theme in mind.  I always loved visiting other people's pages and clicking on their links, so that's the idea I had in mind when creating this webpage: most importantly, I wouldn't put a navigation bar (with the exception of this home page), so you will have to click around.  Regardless, I hope you will find it interesting to look around, enjoy!
+I am an integrated masters physics student at Corpus Christi College in the University of Cambridge.  This will be my homepage, with no particular theme in mind.  I always loved visiting other people's pages and clicking on their links, so that's the idea I had in mind when creating this webpage: most importantly, I wouldn't put a navigation bar (with the exception of the home page), so you will have to click around.  Regardless, I hope you will find it interesting, enjoy!
 
 ## Explore
 
