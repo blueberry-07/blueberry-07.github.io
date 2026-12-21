@@ -16,15 +16,15 @@ The name of this section of the webpage is probably not very helpful, but I was 
 
 I have some study resources for Cambridge students.
 
-- If you happen to be studying IA Earth Sciences or IB Earth Sciences B, [here](https://ramciel.github.io/) is something for you!
+- If you happen to be studying IA Earth Sciences or IB Earth Sciences B, [here](https://ramciel.github.io/) is something for you.
 
-- For Part II physicists, make sure you check out [CamPhys](https://www.camphys.com/)!
+- Part II physicists, make sure to check out [CamPhys](https://www.camphys.com/)
 
 - NST Maths resources: [this](https://www.crataegus.me.uk/supervisions/solutions.html) and [this](https://www.robinson.cam.ac.uk/iar1/teaching/)
 
 ## Other personal websites
 
-Here is a list of my friends' personal websites (in alphabetical order, no favouritism here), they are pretty fun to look through!  Although, they vary in terms of the level of completion and how much updates they have got.
+Here is a list of my friends' personal websites (in alphabetical order, no favouritism here), they are pretty fun to look through, though they vary in terms of the level of completion.
 
 |---|---|---|
 | Chris | [https://leungchristopher.com/](https://leungchristopher.com/) |

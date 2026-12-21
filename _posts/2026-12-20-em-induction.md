@@ -166,3 +166,4 @@ Since the emf is the rate of change of flux, this means that the rate of change 
 
 This method relies on you remembering that the emf induced has a constant magnitude, plus some intuition on rates of change.  However, it is quite efficient as well.  
 
+<span style="color:#77736c; font-size:13px">1.43</span>

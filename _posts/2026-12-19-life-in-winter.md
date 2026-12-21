@@ -40,3 +40,5 @@ In the end, it spirals to, well, I want to earn more money!... But then, once yo
     style="max-width: 100%; width: 400px"
   >
 </figure>
+
+<span style="color:#77736c; font-size:13px">0.45</span>
