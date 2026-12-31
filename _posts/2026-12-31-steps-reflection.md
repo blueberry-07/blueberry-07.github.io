@@ -11,7 +11,7 @@ Hello there, as the year comes to an end, it is natural for us to look back at t
 
 The end of year means lots of chances for data analysis for me!  One metric I’d love to look at is the daily step count, as you get that data quite easily through Apple’s health app and then there’s plenty of things you can do with it – the step count is a proxy of your lifestyle (and probably why these big companies track these data for you).  Anyways, I think it’s harmless fun.
 
-The big thing to share about 2026 is that I’ve failed to meet the 10k step goal, which is a not very serious health goal I have.  The overall mean is 9600, as opposed to the previous years.  Here’s what the average looks like in the previous years:
+The big thing to share about 2026 is that I’ve failed to meet the 10k step goal, which is not a very serious health goal I have.  The overall mean is 9600, as opposed to the previous years.  Here’s what the average looks like in the previous years:
 
 | | 2023 | 2024 | 2025 | 2026 |
 | :--- | ---: | ---: | ---: | ---: |
@@ -86,3 +86,5 @@ And one more graph I want to show, this is a heat map of how the 10k attainment 
 You can really see how May 2026 had this great dip. As for seasonal differences, I can only say there is a minor difference between summer and winter, where I was more willing to walk outside in hotter weathers, but I don’t think it’s that significant. 
 
 To conclude and top off the year, I have now gained greater insight now that I have done statistical analysis on my steps count; the first being that median is a much better measure than mean in the overall performance seeing how the mean gets skewed by days where I destroyed my legs. The second is to pay attention to the overall deterioration of the 10k attainment rate over university life, and to make sure I reduce the <5k days in the future. With that I must say there will be much more fun things to do with this data which i am still pondering, but on a more personal note it is quite sentimental when you’re working with this data as it sort of tells a story about yourself, even if the numbers themselves are dead. Happy new year and here’s to a wonderful year ahead!
+
+<span style="color:#77736c; font-size:13px">1.53</span>
